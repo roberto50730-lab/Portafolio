@@ -1,0 +1,15 @@
+# Dependencias y salidas generadas
+node_modules/
+dist/
+build/
+
+# Archivos locales del sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Variables de entorno y secretos locales
+.env
+.env.*
+!.env.example
